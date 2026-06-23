@@ -1,0 +1,6 @@
+{
+  "name": "Scientific Calculator",
+  "description": "A premium, professional Casio-style scientific calculator integrated with a step-by-step AI mathematics assistant and interactive graph plotter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
